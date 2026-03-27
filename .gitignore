@@ -1,0 +1,12 @@
+[Bb]in/
+[Ob]j/
+*.user
+*.userosscache
+*.sln.docstates
+.vs/
+*.mdf
+*.ldf
+.idea/               
+appsettings.json        
+!appsettings.Example.json 
+appsettings.Development.json
